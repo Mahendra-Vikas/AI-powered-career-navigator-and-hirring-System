@@ -6,7 +6,7 @@ An intelligent career development platform that empowers students to discover ca
 
 ## 🎥 Working Project Demonstration
 
-[Watch the Complete Project Demonstration](PASTE_YOUR_GOOGLE_DRIVE_VIDEO_LINK_HERE)
+[Watch the Complete Project Demonstration](https://docs.google.com/presentation/d/1AnyimXLSI_8I9z9Bl3_aZEXPkdonAAL0/edit?usp=sharing&ouid=116853481088461196856&rtpof=true&sd=true)
 
 ## 🎯 Problem Statement
 
